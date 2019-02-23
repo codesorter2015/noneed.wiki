@@ -6,3 +6,6 @@ It's built on Chrome's v8 Javascript engine.
 
 It's supported ECMAScript features in various versions based on kangax's compat-table.
 
+**How do I find which version of V8 ships with a particular version of Node.js?**
+
+node -p process.versions.v8
